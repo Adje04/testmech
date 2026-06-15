@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Logo from "@/components/Logo";
 
 export default function Footer() {
   return (
@@ -6,12 +7,7 @@ export default function Footer() {
       <div className="mx-auto max-w-7xl space-y-10 px-4 py-16 sm:px-6 lg:px-8">
         <div className="grid gap-8 lg:grid-cols-4">
           <div className="space-y-4">
-            <div className="flex items-center gap-3 text-white">
-              <div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-blue-600 text-sm font-bold">
-                G
-              </div>
-              <span className="font-semibold">Geotech Industries</span>
-            </div>
+           <Logo variant="dark" />
             <p className="text-sm leading-6 text-slate-400">
               Sous-traitance de pièces industrielles et mécaniques en petites et moyennes séries depuis 2004.
             </p>

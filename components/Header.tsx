@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { navLinks } from "@/constants/nav";
+import Logo from "@/components/Logo";
 
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
@@ -11,12 +12,7 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur-sm">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
-        <Link href="/" className="flex items-center gap-3 text-lg font-semibold text-slate-900">
-          <span className="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-blue-600 text-white">
-            G
-          </span>
-          <span>Geotech Industries</span>
-        </Link>
+        <Logo variant="light" />
 
         <nav className="hidden md:flex items-center gap-8 text-sm font-medium text-slate-700">
           {navLinks.map((link) => (
@@ -34,7 +30,7 @@ export default function Header() {
 
         <button
           type="button"
-          className="inline-flex items-center justify-center rounded-lg border border-slate-200 bg-white p-2 text-slate-800 md:hidden"
+          className="inline-flex items-center justify-center  p-2 text-slate-800 md:hidden"
           onClick={() => setIsOpen((current) => !current)}
           aria-label="Toggle navigation"
         >
