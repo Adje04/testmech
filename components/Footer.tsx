@@ -19,24 +19,24 @@ export default function Footer() {
             </h3>
             <ul className="space-y-2 text-sm text-slate-300">
               <li>
-                <a href="#services" className="transition hover:text-white">
+                <Link href="/#services" className="transition hover:text-white">
                   Fraisage
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#services" className="transition hover:text-white">
+                <Link href="/#services" className="transition hover:text-white">
                   Tournage
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#services" className="transition hover:text-white">
+                <Link href="/#services" className="transition hover:text-white">
                   Assemblage
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#services" className="transition hover:text-white">
+                <Link href="/#services" className="transition hover:text-white">
                   Tôlerie
-                </a>
+                </Link>
               </li>
             </ul>
           </div>
@@ -52,9 +52,9 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <a href="#contact" className="transition hover:text-white">
+                <Link href="/#contact" className="transition hover:text-white">
                   Contact
-                </a>
+                </Link>
               </li>
               <li>
                 <a
