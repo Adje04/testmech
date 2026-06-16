@@ -110,7 +110,7 @@ export default function HomePage() {
                 </a>
                 <a
                   href="/about"
-                  className="inline-flex items-center justify-center px-8 py-3 bg-white text-blue-900 font-semibold rounded-lg hover:bg-blue-50 transition-colors"
+                  className="inline-flex items-center justify-center px-8 py-3 bg-white text-blue-900 font-semibold rounded-lg hover:bg-transparent hover:border-2 hover:border-white hover:text-white transition-colors"
                 >
                   En savoir plus
                 </a>

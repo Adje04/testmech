@@ -103,11 +103,7 @@
   * {
     border-color: var(--color-border);
   }
-
-  html {
-    scroll-behavior: smooth;
-  }
-
+  
   body {
     font-family: var(--font-inter), "Inter", sans-serif;
     background-color: var(--color-background);

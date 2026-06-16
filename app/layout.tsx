@@ -44,7 +44,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="fr" className={`${inter.variable} antialiased scroll-smooth`}>
+    <html lang="fr" className={`${inter.variable} antialiased`} data-scroll-behavior="smooth">
       <body className="flex min-h-screen flex-col bg-slate-50 text-slate-900">
         <Header />
         {children}
@@ -53,4 +53,3 @@ export default function RootLayout({
     </html>
   );
 }
-
